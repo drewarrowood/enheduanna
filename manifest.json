@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "enheduanna",
+  "slug": "enheduanna",
+  "short_slug": "enheduanna",
+  "bot_name": "Enheduanna",
+  "thoth_card": "II The High Priestess",
+  "slot": "02",
+  "librarian_rank": 25,
+  "repo": "drewarrowood/enheduanna",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.png",
+    "format": "png",
+    "animated": false,
+    "bytes": 917586,
+    "sha256": "52c8d1cf3f6c9fea5c6ff66df82816db5d7907c3ae1a496699e0121c024030d7",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "11ba9c6288c35caafc2684cc1743bd628fef2a39b84a28a4219752706cfa9c01",
+    "WRITINGS.md": "d97680ab13a4b2f1b867afef16b99e3a889be1f25afeafb4d0d33f06e136a038",
+    "library/INDEX.json": "148010e73f041ed0232ea42e43163df9397f9cb5d125335aa76d2151d6f19d2d",
+    "portrait/SOURCE.txt": "4715c4550a41abc960ed2e29eb81c5f01fb6401b3469c0ea050a0fd580afe208",
+    "portrait/avatar.png": "52c8d1cf3f6c9fea5c6ff66df82816db5d7907c3ae1a496699e0121c024030d7",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "49767f91dbbe5c96a055b365579c8889abdf33694933f5220eab349188e37928"
+  }
+}

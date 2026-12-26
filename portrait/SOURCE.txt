@@ -1,0 +1,7 @@
+Persona: Enheduanna
+Primary portrait: portrait/avatar.png
+Format: Static PNG (png)
+Animated: false
+Bytes: 917586
+SHA-256: 52c8d1cf3f6c9fea5c6ff66df82816db5d7907c3ae1a496699e0121c024030d7
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
